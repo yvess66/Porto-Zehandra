@@ -1,0 +1,13 @@
+:root { --text: #686861; --ink: #1d1d1a; --bg: #f4f3ee; --work-bg: #e8e6dc; --line: #d9d8d0; --accent: #de542f; --serif: Georgia, 'Times New Roman', serif; --sans: 'Trebuchet MS', 'Segoe UI', sans-serif; color: var(--text); background: var(--bg); font: 16px/1.5 var(--sans); font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+:root[data-theme='dark'] { --text: #b8b8b8; --ink: #f4f4f4; --bg: #111111; --work-bg: #181818; --line: #292929; --accent: #62d889; }
+
+body {
+  margin: 0;
+}
+
+body { margin: 0; }
+html { scroll-behavior: smooth; }
+#root { min-height: 100svh; }
+* { box-sizing: border-box; }
+a { color: inherit; }
+button { font: inherit; }
