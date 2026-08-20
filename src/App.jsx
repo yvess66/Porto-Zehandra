@@ -82,7 +82,7 @@ function App() {
             <img className="profile-avatar" src={heroImg} alt="Zehandra Gibran Nugroho" />
             <div>
               <h2>Zehandra Gibran Nugroho</h2>
-              <p>Digital Designer</p>
+              <p>Software Engineer</p>
             </div>
           </div>
           <button className="theme-toggle" onClick={() => setDark(!dark)} aria-label="Toggle theme">
