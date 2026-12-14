@@ -30,10 +30,10 @@ const experience = [
 const stack = [
   ['React', 'Frontend development', reactLogo],
   ['Laravel', 'Backend development', laravelLogo],
-  ['PHP', 'Web programming', phpLogo],
+  ['PHP', 'Server-side scripting', phpLogo],
   ['Flutter', 'Mobile app development', flutterLogo],
-  ['Python', 'Programming and data processing', pythonLogo],
-  ['Dart', 'Programming language', dartLogo],
+  ['Python', 'Data processing and automation', pythonLogo],
+  ['Dart', 'Cross-platform app language', dartLogo],
 ]
 
 function Reveal({ children, className = '' }) {
