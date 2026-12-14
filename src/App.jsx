@@ -123,9 +123,8 @@ function App() {
 
         <section className="profile-about">
           <h3><strong>About me.</strong></h3>
-          <p1>A recent Informatics Engineering graduate with hands-on experience in full-stack web and mobile application development. 
-            Proficient in HTML, CSS, JavaScript, PHP, Python, Flutter, Dart, SQLite, and MySQL. 
-            Passionate about problem-solving and building user-friendly applications, I am seeking an opportunity to contribute to a dynamic team while delivering impactful real-world solutions.</p1>
+          <p1>A recent Informatics Engineering graduate with hands-on experience in full-stack web and mobile application development, as well as IT governance. Proficient in HTML, CSS, JavaScript, PHP, Python, Flutter, Dart, SQLite, and MySQL. 
+              Passionate about problem-solving and building user-friendly applications, I am seeking an opportunity to contribute to a dynamic team while delivering impactful real-world solutions.</p1>
         </section>
 
         <section className="profile-stack">
