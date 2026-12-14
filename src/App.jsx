@@ -320,18 +320,30 @@ function ProjectDetail({ project, onBack }) {
       <button className="back-link" onClick={onBack}>
         ← Back to work
       </button>
-      <div className={`detail-art ${project.tone}`} style={project.detailImage ? { backgroundImage: `url(${project.detailImage})`, backgroundSize: 'cover', backgroundPosition: 'center' } : undefined}>
-        {!project.detailImage && <span>{project.title}</span>}
-      </div>
-      <p className="section-label">Project / {project.year}</p>
-      <h1>{project.title}</h1>
-      <p className="detail-type">{project.type}</p>
-      <div className="detail-text">
-        <p>
+
+      <header className="detail-header">
+        <p className="section-label">Project / {project.year}</p>
+        <h1>{project.title}</h1>
+        <p className="detail-type">{project.type}</p>
+      </header>
+
+      <div className="detail-body">
+        <p className="detail-desc">
           {project.description || 'A considered visual language for a new way of seeing and making. This project brings strategy, identity and digital craft together in one clear experience.'}
         </p>
-        <p>Role: Mobile Application Developer.</p>
+        <dl className="detail-meta">
+          <div><dt>Year</dt><dd>{project.year}</dd></div>
+          <div><dt>Type</dt><dd>{project.type}</dd></div>
+          <div><dt>Role</dt><dd>Mobile Application Developer</dd></div>
+        </dl>
       </div>
+
+      <div className={`detail-art ${project.tone}`}>
+        {project.detailImage
+          ? <img src={project.detailImage} alt={`${project.title} interface`} />
+          : <span>{project.title}</span>}
+      </div>
+
       <button className="back-link next" onClick={onBack}>
         View all projects ↗
       </button>
